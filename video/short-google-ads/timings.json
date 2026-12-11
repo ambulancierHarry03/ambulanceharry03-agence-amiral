@@ -1,0 +1,127 @@
+{
+ "duration": 87.76,
+ "voice_start": 0.0,
+ "voice_end": 87.5011,
+ "chunks": [
+  {
+   "i": 1,
+   "text": "Zéro impression.",
+   "start": 0.0,
+   "end": 0.903
+  },
+  {
+   "i": 2,
+   "text": "Depuis deux jours, ma campagne Google Ads ne s'affiche plus.",
+   "start": 1.851,
+   "end": 5.471
+  },
+  {
+   "i": 3,
+   "text": "Et pourtant, Google la dit éligible.",
+   "start": 6.303,
+   "end": 8.817
+  },
+  {
+   "i": 4,
+   "text": "Alors j'ai demandé à Claude de trouver pourquoi. Et j'ai tout filmé.",
+   "start": 9.927,
+   "end": 13.621
+  },
+  {
+   "i": 5,
+   "text": "D'abord, l'enquête, sans rien modifier.",
+   "start": 14.672,
+   "end": 17.322
+  },
+  {
+   "i": 6,
+   "text": "Côté notifications : le suivi avancé des conversions ne fonctionne pas. Côté facturation : rien d'anormal.",
+   "start": 18.129,
+   "end": 24.124
+  },
+  {
+   "i": 7,
+   "text": "Puis il ouvre l'historique des modifications.",
+   "start": 24.952,
+   "end": 27.651
+  },
+  {
+   "i": 8,
+   "text": "Et là, tout s'éclaire.",
+   "start": 28.605,
+   "end": 29.752
+  },
+  {
+   "i": 9,
+   "text": "Mercredi soir, la recommandation C P A cible avait été appliquée. Fini le C P C manuel, place aux enchères automatiques, avec une cible à vingt euros.",
+   "start": 30.766,
+   "end": 41.235
+  },
+  {
+   "i": 10,
+   "text": "Mais dans les réglages, surprise : la cible était à deux euros.",
+   "start": 42.128,
+   "end": 45.668
+  },
+  {
+   "i": 11,
+   "text": "Deux euros par conversion, quand un seul clic coûte environ un euro soixante-dix.",
+   "start": 46.752,
+   "end": 51.107
+  },
+  {
+   "i": 12,
+   "text": "Autant dire que Google ne pouvait presque plus enchérir.",
+   "start": 52.125,
+   "end": 55.377
+  },
+  {
+   "i": 13,
+   "text": "Claude m'explique, puis attend mon accord avant de toucher aux réglages.",
+   "start": 56.512,
+   "end": 61.541
+  },
+  {
+   "i": 14,
+   "text": "Je dis oui.",
+   "start": 62.388,
+   "end": 62.783
+  },
+  {
+   "i": 15,
+   "text": "Retour au C P C manuel : c'est de nouveau moi qui fixe les enchères.",
+   "start": 63.02,
+   "end": 66.934
+  },
+  {
+   "i": 16,
+   "text": "Les impressions vont-elles revenir ?",
+   "start": 68.071,
+   "end": 69.823
+  },
+  {
+   "i": 17,
+   "text": "Réponse dans les prochains jours. Abonnez-vous pour voir la suite.",
+   "start": 70.765,
+   "end": 73.604
+  },
+  {
+   "i": 18,
+   "text": "La leçon : n'appliquez jamais une recommandation Google sans la comprendre.",
+   "start": 74.714,
+   "end": 78.776
+  },
+  {
+   "i": 19,
+   "text": "Votre campagne ne diffuse plus ?",
+   "start": 79.783,
+   "end": 81.418
+  },
+  {
+   "i": 20,
+   "text": "Écrivez DIAGNOSTIC en commentaire, et partagez à quelqu'un qui fait de la pub sur Google.",
+   "start": 82.304,
+   "end": 87.501
+  }
+ ]
+}

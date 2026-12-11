@@ -1,0 +1,8 @@
+TITRE
+Zéro impression sur Google Ads : j'ai demandé à Claude de trouver pourquoi 🔍
+
+DESCRIPTION
+Ma campagne Google Ads ne s'affichait plus (0 impression), alors que Google la disait « éligible ». Claude a mené l'enquête : une recommandation « CPA cible » appliquée avec une cible à 2 € au lieu de 20 €. Retour au CPC manuel. Les résultats dans les prochains jours.
+Ta campagne ne diffuse plus ? Écris « DIAGNOSTIC » en commentaire.
+
+#googleads #publicite #entrepreneur #marketingdigital #claude #ia
